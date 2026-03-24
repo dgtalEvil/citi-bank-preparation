@@ -1,3 +1,8 @@
+// 1. implement a functionality to fetch new messages for every 5 seconds.
+// 2. new messages should be visible on the top.
+// 3. New messages should be hilight with different background/text color and previous messages should not be hilighted (Remove color).
+
+
 const url = "https://jsonplaceholder.typicode.com/comments";
 const container = document.getElementById("messages");
 let intervalId;

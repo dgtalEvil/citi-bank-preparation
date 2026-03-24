@@ -1,4 +1,4 @@
-// 3. JavaScript Task (Plain JavaScript):
+// JavaScript Task (Plain JavaScript):
 
 // • Fetch data from an API using plain JavaScript
 // • Group the fetched data by ID

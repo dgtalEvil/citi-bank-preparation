@@ -1,3 +1,9 @@
+// • Fetch a set of comments from an API and display them in the UI 
+// • Fetch five new comments every 5 seconds using query parameters 
+// • Highlight new comments using CSS 
+// • Remove highlight from old comments 
+
+
 const container = document.getElementById('comments');
 
 let start = 0;
