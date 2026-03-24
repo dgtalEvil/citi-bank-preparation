@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Todo Cards</title>
+
+<style>
+
+body{
+  font-family: Arial;
+  background:#f4f4f4;
+}
+
+#container{
+  display:flex;
+  /* flex-wrap:wrap; */
+  gap:20px;
+  padding:20px;
+}
+
+.card{
+  background:white;
+  width:400px;
+  padding:15px;
+  border-radius:8px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-top:0;
+}
+
+.todo{
+  font-size:14px;
+  border-bottom:1px solid #eee;
+  padding:5px 0;
+}
+
+.completed{
+  text-decoration:line-through;
+  color:gray;
+}
+
+.pagination{
+  text-align:center;
+  /* margin:20px; */
+}
+
+button{
+  padding:8px 16px;
+  /* margin:5px; */
+}
+
+</style>
+</head>
+
+<body>
+
+<h2 style="text-align:center">User Todos</h2>
+
+<div id="container"></div>
+
+<div class="pagination">
+<button id="prev" disabled>Prev</button>
+<button id="next">Next</button>
+</div>
+
+<script src="index1.js"></script>
+
+</body>
+</html>
